@@ -18,3 +18,6 @@ class Point2D:
     def __xor__(self, other):
         difference = other - self
         return self + difference / 2
+
+    def __hash__(self):
+        return hash((self.x, self.y))
